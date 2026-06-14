@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Invitación especial de cumpleaños de Juany Isabel.">
+  <title>50 años | Juany Isabel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="opening" id="opening">
+    <div class="opening__panel">
+      <p class="eyebrow">Invitación especial</p>
+      <h1>Juany Isabel</h1>
+      <p class="opening__subtitle">50 años llenos de gratitud, alegría y bendiciones.</p>
+      <button class="primary-button" id="openInvitation" type="button">Abrir invitación</button>
+      <p class="opening__note">Entra en Abrir invitación para ver más detalles.</p>
+    </div>
+  </div>
+
+  <audio id="birthdaySong" preload="auto" loop>
+    <source src="assets/LOVE ME LIKE YOU DO - Ellie Goulding  Sax Cover by Daniele Vitale.mp3" type="audio/mpeg">
+  </audio>
+
+  <button class="music-toggle" id="musicToggle" type="button" aria-label="Activar o pausar música">
+    <span id="musicIcon">♪</span>
+  </button>
+
+  <main class="site-shell">
+    <section class="hero section reveal">
+      <div class="hero__content">
+        <p class="eyebrow">50 años</p>
+        <h2>Juany Isabel</h2>
+        <p class="hero__date">Domingo 28 de junio</p>
+        <p class="hero__text">
+          Llegar a esta etapa llena de gratitud y alegría es una bendición.
+          Gracias por acompañarme en este hermoso capítulo de mi historia.
+        </p>
+        <a class="secondary-button" href="#programa">Ver programa</a>
+      </div>
+    </section>
+
+    <section class="section countdown reveal" aria-labelledby="contador-title">
+      <p class="eyebrow">Falta poco</p>
+      <h2 id="contador-title">Cuenta regresiva</h2>
+      <div class="countdown__grid" id="countdown">
+        <div class="countdown__item">
+          <strong id="days">00</strong>
+          <span>Días</span>
+        </div>
+        <div class="countdown__item">
+          <strong id="hours">00</strong>
+          <span>Horas</span>
+        </div>
+        <div class="countdown__item">
+          <strong id="minutes">00</strong>
+          <span>Minutos</span>
+        </div>
+        <div class="countdown__item">
+          <strong id="seconds">00</strong>
+          <span>Segundos</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section message reveal">
+      <div class="message__card">
+        <p>
+          Celebremos la vida, los recuerdos y la dicha de compartir este día
+          con las personas que hacen más bonito el camino.
+        </p>
+      </div>
+    </section>
+
+    <section class="section schedule reveal" id="programa" aria-labelledby="programa-title">
+      <p class="eyebrow">Programa</p>
+      <h2 id="programa-title">Momentos del día</h2>
+      <div class="timeline">
+        <article class="timeline__item">
+          <time>12:00 p. m.</time>
+          <div>
+            <h3>Recepción</h3>
+            <p>Bienvenida a los invitados.</p>
+          </div>
+        </article>
+        <article class="timeline__item">
+          <time>1:30 p. m.</time>
+          <div>
+            <h3>Ceremonia y brindis</h3>
+            <p>Un momento especial para agradecer y celebrar.</p>
+          </div>
+        </article>
+        <article class="timeline__item">
+          <time>2:00 p. m.</time>
+          <div>
+            <h3>Almuerzo</h3>
+            <p>Un banquete preparado para compartir.</p>
+          </div>
+        </article>
+        <article class="timeline__item">
+          <time>3:00 p. m.</time>
+          <div>
+            <h3>Baile</h3>
+            <p>Música en vivo y diversión.</p>
+          </div>
+        </article>
+        <article class="timeline__item">
+          <time>11:00 p. m.</time>
+          <div>
+            <h3>Despedida</h3>
+            <p>Cierre de una celebración inolvidable.</p>
+          </div>
+        </article>
+      </div>
+      <a class="secondary-button schedule__button" href="#asistencia">Confirmar asistencia</a>
+    </section>
+
+    <section class="section dress-code reveal" aria-labelledby="dress-title">
+      <span class="dress-code__star" aria-hidden="true">&#10022;</span>
+      <div class="venue-info" aria-label="Ubicación del evento">
+        <span class="venue-info__icon" aria-hidden="true">⌖</span>
+        <p class="venue-info__label">Ubicación</p>
+        <h3>Salón de Eventos JKS</h3>
+        <p>Pasaje Comercial #223, El Tambo.</p>
+        <p>Altura del parque de los sombreros</p>
+      </div>
+    </section>
+
+    <section class="section gallery reveal" aria-labelledby="galeria-title">
+      <p class="eyebrow">Recuerdos</p>
+      <h2 id="galeria-title">Galería de Juany Isabel</h2>
+      <div class="gallery__grid">
+        <button class="photo-card" type="button" data-full="assets/foto-juany-1.png" aria-label="Ver foto 1 de Juany Isabel">
+          <img src="assets/foto-juany-1.png" alt="Juany Isabel sonriendo junto al río">
+        </button>
+        <button class="photo-card" type="button" data-full="assets/foto-juany-2.png" aria-label="Ver foto 2 de Juany Isabel">
+          <img src="assets/foto-juany-2.png" alt="Juany Isabel en un paseo por un pueblo tradicional">
+        </button>
+        <button class="photo-card" type="button" data-full="assets/foto-juany-3.png" aria-label="Ver foto 3 de Juany Isabel">
+          <img src="assets/foto-juany-3.png" alt="Juany Isabel en una cena con vista nocturna">
+        </button>
+        <button class="photo-card" type="button" data-full="assets/foto-juany-4.png" aria-label="Ver foto 4 de Juany Isabel">
+          <img src="assets/foto-juany-4.png" alt="Juany Isabel celebrando en una terraza de noche">
+        </button>
+      </div>
+    </section>
+
+    <section class="section closing reveal" id="asistencia">
+      <div class="attendance">
+        <p class="eyebrow">Asistencia</p>
+        <h2>Confirma tu presencia</h2>
+        <button class="primary-button attendance__button" id="confirmAttendance" type="button">Confirmar asistencia</button>
+      </div>
+    </section>
+
+    <section class="section closing reveal">
+      <p class="eyebrow">Con cariño</p>
+      <h2>Te espero para celebrar juntos</h2>
+      <p>Tu presencia hará que este día sea aún más especial.</p>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox__close" id="lightboxClose" type="button" aria-label="Cerrar imagen">×</button>
+    <img id="lightboxImage" src="" alt="">
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

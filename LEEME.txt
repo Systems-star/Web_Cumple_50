@@ -1,0 +1,12 @@
+Web de invitacion de cumpleanos para Juany Isabel.
+
+Archivos principales:
+- index.html
+- styles.css
+- script.js
+- assets/
+
+Para que suene la cancion, coloca el archivo MP3 dentro de la carpeta assets con este nombre exacto:
+you-are-beautiful-james-blunt.mp3
+
+Nota: los navegadores modernos bloquean la musica automatica si no hay una accion del usuario. Por eso la musica empieza al tocar "Abrir invitacion" o el boton musical.
